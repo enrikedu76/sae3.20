@@ -5,7 +5,8 @@ Projet de robot auto-équilibré Elegoo Tumbller dans le cadre d'une SAE
 Installation et utilisation
 
 Ouvrir la version voulu du projet
-telecharger le fichier principal .ino avec Arduino IDE.
+cliquer sur le dossier pour accéder au fichier.ino
+telecharger/copier  le fichier principal .ino avec Arduino IDE.
 Connecter le robot à l'ordinateur via USB.
 Téléverser le programme sur la carte de commande.
 Placer le robot sur une surface plane et effectuer les essais d'équilibrage dans un espace dégagé.
