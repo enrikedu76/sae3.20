@@ -1,2 +1,2 @@
-La version demandé pour le jalon de rendu 1 du projet de SAE
-Le code du robot auto équilibré raccourci et sans les fonctions non utiles au fonctionnement de base du robot auto équilibré
+V3 version correcte pour le rendu du jalon1 
+Robot auto équilibré + mode couché si il descend en dessous de la plage angle_max/angle_min + remise en mode équilibré si dans la bonne plage pendant quelque seconde
