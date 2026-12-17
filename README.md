@@ -1,15 +1,8 @@
 # sae3.20
 Projet de robot auto-équilibré Elegoo Tumbller dans le cadre d'une SAE 
 
-
-Installation et utilisation
-
-Ouvrir la version voulu du projet
-cliquer sur le dossier pour accéder au fichier.ino
-telecharger/copier  le fichier principal .ino avec Arduino IDE.
-Connecter le robot à l'ordinateur via USB.
-Téléverser le programme sur la carte de commande.
-Placer le robot sur une surface plane et effectuer les essais d'équilibrage dans un espace dégagé.
-
-
-projet réalisé par Valentin Blainville, Kentin Pilet et Marion Cornil-Horcholles
+avancement en continu + détection mur par ultrason.
+limite observées:
+- les ultrasons sont envoyés droit devant avec un système d'aller retour donc si l'obstacle n'est pas perpendiculaire au robot les ondes ne reviennent pas directement au capteurs et donc ne détecte  pas l'obstacle
+- le  capteurs ultrasons émet en ligne droite et donc n’émet pas sur l'envergure totale du robot ce qui fait que si l'obstacle n'est pas devant le centre du robot il peux ne pas être détecté
+  
